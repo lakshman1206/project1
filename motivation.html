@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Motivation</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f4f4f4;
+            padding: 50px;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            border: none;
+            background: green;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #msg {
+            margin-top: 10px;
+            color: green;
+            font-weight: bold;
+        }
+        a {
+            display: block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Stay Motivated 💪</h1>
+
+    <p id="quote">"Push yourself, because no one else will do it for you."</p>
+
+    <button onclick="changeQuote()">Inspire Me ✨</button>
+
+    <div id="msg"></div>
+
+    <a href="index.html">⬅ Back to Home</a>
+</div>
+
+<script>
+function changeQuote() {
+    document.getElementById("quote").innerText =
+        "Success starts with self-discipline.";
+    
+    document.getElementById("msg").innerText =
+        "🔥 Keep pushing forward!";
+}
+</script>
+
+</body>
+</html>
